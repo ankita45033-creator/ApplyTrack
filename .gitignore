@@ -1,0 +1,4 @@
+node_modules/
+.env
+hs_err_pid*.log
+dist/
